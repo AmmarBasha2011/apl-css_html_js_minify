@@ -1,20 +1,20 @@
 {
-  "name": "css_html_js_minify",
-  "package": "css-html-js-minify",
-  "version": "1.0.0",
-  "title": "مكتبة css_html_js_minify — مكتبة css_html_js_minify للغة APL للغة APL",
-  "description": "مكتبة css_html_js_minify للغة APL. كلمات عربية للغة APL تلف حزمة css_html_js_minify.",
-  "entry": "css_html_js_minify_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "css-html-js-minify"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "css_html_js_minify"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-css_html_js_minify"
+ "name": "css_html_js_minify",
+ "package": "css-html-js-minify",
+ "version": "1.0.0",
+ "title": "مكتبة css_html_js_minify للغة APL",
+ "description": "مكتبة css_html_js_minify للغة APL. كلمات عربية للغة APL تلف حزمة css_html_js_minify.",
+ "entry": "css_html_js_minify_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "css-html-js-minify"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "css_html_js_minify"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-css_html_js_minify"
 }
